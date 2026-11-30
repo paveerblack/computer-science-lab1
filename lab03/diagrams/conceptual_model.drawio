@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="ER-Модель" id="er-lab3">
+    <mxGraphModel dx="1480" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1480" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;Профиль_студента&lt;/b&gt;&lt;hr size='1'&gt;PK  id : Число&lt;br&gt;FK  student_id : Число (1:1)&lt;br&gt;телефон : Строка&lt;br&gt;город : Строка&lt;br&gt;уровень_подготовки : Строка&lt;br&gt;о_себе : Строка" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#f3e8ff;strokeColor=#7c3aed;fontColor=#0f172a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="75" width="240" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b&gt;Студент&lt;/b&gt;&lt;hr size='1'&gt;PK  id : Число&lt;br&gt;ФИО : Строка&lt;br&gt;email : Строка&lt;br&gt;дата_регистрации : Дата&lt;br&gt;активен : Логическое" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#e0f2fe;strokeColor=#0284c7;fontColor=#0f172a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="335" width="240" height="149" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;Запись_на_курс (M:N)&lt;/b&gt;&lt;hr size='1'&gt;PK  id : Число&lt;br&gt;FK  student_id : Число&lt;br&gt;FK  course_id : Число&lt;br&gt;дата_записи : Дата&lt;br&gt;прогресс : Число (вычисл.)&lt;br&gt;статус_обучения : Строка" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#0f172a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="420" y="335" width="250" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;Курс&lt;/b&gt;&lt;hr size='1'&gt;PK  id : Число&lt;br&gt;FK  instructor_id : Число&lt;br&gt;название : Строка&lt;br&gt;описание : Строка&lt;br&gt;категория : Строка&lt;br&gt;опубликован : Логическое&lt;br&gt;дата_создания : Дата" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#0f172a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="825" y="315" width="240" height="191" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;Преподаватель&lt;/b&gt;&lt;hr size='1'&gt;PK  id : Число&lt;br&gt;ФИО : Строка&lt;br&gt;email : Строка&lt;br&gt;специализация : Строка&lt;br&gt;дата_регистрации : Дата" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#e0f2fe;strokeColor=#0284c7;fontColor=#0f172a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="825" y="75" width="240" height="149" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b&gt;Учебный_материал&lt;/b&gt;&lt;hr size='1'&gt;PK  id : Число&lt;br&gt;FK  course_id : Число&lt;br&gt;название : Строка&lt;br&gt;тип_материала : Строка&lt;br&gt;содержимое : Строка&lt;br&gt;порядковый_номер : Число&lt;br&gt;дата_публикации : Дата/время" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#fce7f3;strokeColor=#db2777;fontColor=#0f172a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1195" y="295" width="245" height="191" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;b&gt;Задание&lt;/b&gt;&lt;hr size='1'&gt;PK  id : Число&lt;br&gt;FK  course_id : Число&lt;br&gt;название : Строка&lt;br&gt;формулировка : Строка&lt;br&gt;максимальный_балл : Число&lt;br&gt;срок_сдачи : Дата и время" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#fee2e2;strokeColor=#dc2626;fontColor=#0f172a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="825" y="585" width="240" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;b&gt;Результат_обучения&lt;/b&gt;&lt;hr size='1'&gt;PK  id : Число&lt;br&gt;FK  student_id : Число&lt;br&gt;FK  assignment_id : Число&lt;br&gt;ответ : Строка&lt;br&gt;балл : Число&lt;br&gt;статус : Строка&lt;br&gt;дата_сдачи : Дата и время" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#f1f5f9;strokeColor=#475569;fontColor=#0f172a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="420" y="585" width="250" height="191" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="1 : 1&lt;br&gt;(имеет профиль)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;fontColor=#1e293b;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="1 : N&lt;br&gt;(записывается)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;fontColor=#1e293b;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="1 : N&lt;br&gt;(содержит записи)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;fontColor=#1e293b;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="5" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="1 : N&lt;br&gt;(ведёт курсы)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;fontColor=#1e293b;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="6" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="1 : N&lt;br&gt;(включает)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;fontColor=#1e293b;exitX=1;exitY=0.45;exitDx=0;exitDy=0;entryX=0;entryY=0.45;entryDx=0;entryDy=0;" edge="1" parent="1" source="5" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="1 : N&lt;br&gt;(содержит задания)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;fontColor=#1e293b;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="5" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="1 : N&lt;br&gt;(имеет результаты)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;fontColor=#1e293b;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="8" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="1 : N&lt;br&gt;(отправляет работы)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;fontColor=#1e293b;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
