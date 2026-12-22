@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Product-Scheme" id="lab6-webflow">
+    <mxGraphModel dx="1280" dy="640" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="640" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Проектируемые элементы продукта (интерфейс бюро)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="235" y="68" width="360" height="475" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Компоненты платформы Webflow (SaaS)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=12;fillColor=#f0fdf4;strokeColor=#16a34a;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="635" y="68" width="330" height="475" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Внешние сервисы" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=12;fillColor=#fdf2f8;strokeColor=#db2777;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="68" width="240" height="475" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Посетитель /&lt;br&gt;Потенциальный клиент" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="215" width="170" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Редактор /&lt;br&gt;Архитектор бюро" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="415" width="170" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Главная страница&lt;br&gt;(Static Page)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#0284c7;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="265" y="110" width="300" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="Портфолио с фильтрацией&lt;br&gt;(Collection List + ProjectCard)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#0284c7;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="265" y="215" width="300" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Карточка проекта&lt;br&gt;(Collection Page: /projects/[slug])" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#0284c7;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="265" y="325" width="300" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="Форма заявки на проект&lt;br&gt;(Form Block)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#0284c7;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="265" y="438" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Webflow Hosting &amp; CDN&lt;br&gt;(HTTPS, публикация страниц)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="665" y="110" width="270" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Webflow CMS Collections&lt;br&gt;Projects • Categories • Architects" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="665" y="250" width="270" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="Webhooks и Data API v2&lt;br&gt;(form_submission, REST API)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="665" y="438" width="270" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="Клиентский JS-скрипт&lt;br&gt;(мультифильтрация / аналитика)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#fce7f3;strokeColor=#db2777;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="185" width="195" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="Внешняя CRM / Почта&lt;br&gt;(приём заявок и лидов)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce7f3;strokeColor=#db2777;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="434" width="195" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="выбор фильтра" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="5" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="переход" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="7" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="клик проекта" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="8" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="отправка заявки" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="9" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="HTML/CSS/JS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="11" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="список" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;exitX=0;exitY=0.3;entryX=1;entryY=0.5;" edge="1" parent="1" source="12" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="поля CMS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;exitX=0;exitY=0.7;entryX=1;entryY=0.5;" edge="1" parent="1" source="12" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="заявка" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="10" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="Webhook JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="13" target="15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="Custom Code" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;exitX=1;exitY=0.5;entryX=0;entryY=0.3;" edge="1" parent="1" source="11" target="14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="добавление/правка проектов в Designer/Editor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.8;fontSize=11;exitX=0.5;exitY=1;entryX=0.5;entryY=1;" edge="1" parent="1" source="6" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
